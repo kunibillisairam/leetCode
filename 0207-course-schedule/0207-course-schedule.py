@@ -7,10 +7,9 @@ class Solution:
             return True
         adj = [[] for i in range(n)]
         
-        for p in range(len(pre)):
-            d[pre[p][0]]+=1
-            adj[pre[p][1]].append(pre[p][0])
-
+        for u,v in pre:
+            adj[v].append(u)
+            d[u]+=1
 
         c=0
         for i in range(n):
