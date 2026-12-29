@@ -1,6 +1,4 @@
-SELECT name as Customers
+select name AS Customers 
 from Customers
-where id not in (
-    select customerId
-    from Orders
-);
+where 
+    id NOT IN (select customerId from  Orders );
